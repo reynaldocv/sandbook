@@ -1,7 +1,7 @@
 ---
 layout:     poema
 title:      "Palabrería I"
-date:       2020-01-08 16:59:43 +0000
+date:       2019-10-18 16:59:43 +0000
 category:   Palabrerías-2020
 ---
     Estaba sobre aquella cama de diáfano blanco;
