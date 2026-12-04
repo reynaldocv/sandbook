@@ -19,5 +19,6 @@ category: Sonetos-2019
     El mar y la dicha en Copacabana,
     y en Ipanema vamos a acabar.
     
-    Vamos a festejar a Copacabana 
-    e Ipanema hasta dar con el mañana.
+    Vamos a festejar en Copacabana 
+    e Ipanema hasta llegar la mañana.
+/
